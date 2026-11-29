@@ -63,7 +63,7 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
-- name: 8|TEHRANARGO🇩🇪@
+- name: 8|TEHRANARGO@
   obfs: salamander
   obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
   password: 74bec046f0004aa5bc280ecc4ab50465
@@ -71,6 +71,30 @@ proxies:
   server: 216.73.157.142
   skip-cert-verify: false
   sni: 216.73.157.142
+  tls: false
+  type: hysteria2
+- name: 8|SG-@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 18.143.147.38
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: 8|KR-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 3.38.117.53
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: 8|🇸🇬SG-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.179.237.144
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: 8|@VPsave
@@ -119,7 +143,7 @@ proxies:
   sni: donige.grandserver8.ir
   tls: false
   type: hysteria2
-- name: 8|24@exclavevpn
+- name: 8|🇷24@exclavevpn
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 13.36.234.11
@@ -147,13 +171,12 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: 8|#️⃣6@ConfigV2RayNG
+- name: 8|#️⃣6@oneclickvpnkeys
   obfs: salamander
   obfs-password: SalamanderNL2026
   password: NL2026hy
   port: 8443
   server: 147.45.149.88
-  skip-cert-verify: false
   sni: nl.nobelchat.ru
   tls: false
   type: hysteria2
