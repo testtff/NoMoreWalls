@@ -1,12 +1,4 @@
 proxies:
-- name: 8|🇺🇸US-🚀@VPNine1
-  password: bwh-hy2-9f4a7c2e8b1d6053
-  port: 443
-  server: 176.122.147.114
-  skip-cert-verify: true
-  sni: mingabc.duckdns.org
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 13|🇺🇸 美国1|@ripaojiedian
   network: ws
