@@ -1,13 +1,4 @@
 proxies:
-- name: 8|41@oneclickvpnkeys
-  obfs: salamander
-  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
-  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
-  port: 443
-  server: hhhhh.apruxdomain.lol
-  sni: hhhhh.apruxdomain.lol
-  tls: false
-  type: hysteria2
 - name: 15|DE_speednode_0003
   password: None
   port: 443
