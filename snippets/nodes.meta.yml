@@ -1,5 +1,5 @@
 proxies:
-- name: 7,8|📤41@oneclickvpnkeys
+- name: 7|15@exclavevpn
   obfs: salamander
   obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
   password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
@@ -7,6 +7,13 @@ proxies:
   server: hhhhh.apruxdomain.lol
   skip-cert-verify: true
   sni: hhhhh.apruxdomain.lol
+  tls: false
+  type: hysteria2
+- name: 8|@canfingV2rayNG
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: 8|@B2Hub
@@ -25,13 +32,6 @@ proxies:
   server: 108.181.9.242
   skip-cert-verify: true
   sni: iosapps.itunes.apple.com
-  tls: false
-  type: hysteria2
-- name: 8|63@oneclickvpnkeys
-  password: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  port: 443
-  server: 45.133.210.40
-  sni: hys25.aidating.am
   tls: false
   type: hysteria2
 - name: 8|Telegram:@v2rayng3
@@ -136,6 +136,15 @@ proxies:
   sni: sync.lvregina.top
   tls: false
   type: hysteria2
+- name: '8|@VPsave #1'
+  obfs: salamander
+  obfs-password: da46afcd70aee39439c6bfdafa387235
+  password: aa1277571258a76e3274aa6bb30e38aa
+  port: 443
+  server: 48.102.166.185
+  skip-cert-verify: false
+  tls: false
+  type: hysteria2
 - name: 8|@KAFING_2
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
@@ -191,14 +200,6 @@ proxies:
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
-  sni: app.streamru30.net
-  tls: false
-  type: hysteria2
-- name: '8|@OutlineReleasedKey #8'
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
-  skip-cert-verify: true
   sni: app.streamru30.net
   tls: false
   type: hysteria2
