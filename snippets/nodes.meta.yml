@@ -146,18 +146,10 @@ proxies:
 - name: '8|@OutlineReleasedKey #2'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
-  server: 31.58.118.183
-  skip-cert-verify: false
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- name: '8|@OutlineReleasedKey #3'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #4'
+- name: '8|@OutlineReleasedKey #3'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -166,14 +158,14 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '8|@OutlineReleasedKey #5'
+  name: '8|@OutlineReleasedKey #4'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #6'
+- name: '8|@OutlineReleasedKey #5'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
