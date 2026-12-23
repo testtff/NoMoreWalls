@@ -1,11 +1,4 @@
 proxies:
-- name: 8|@VPsave
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 171.22.183.158
-  sni: 171.22.183.158
-  tls: false
-  type: hysteria2
 - name: 8|@OutlineReleasedKey
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -17,17 +10,6 @@ proxies:
   port: 42848
   server: 91.211.27.231
   sni: 91.211.27.231
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: 8|@V2rayNPVTConfig
-  obfs: salamander
-  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
-  password: '1798449136'
-  port: 443
-  server: 84.38.185.57
-  sni: us3.lumacache.com
   tls: false
   type: hysteria2
 - name: 8|@meliproxyy
@@ -48,16 +30,11 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '8|@meliproxyy #1'
-  obfs: salamander
-  obfs-password: eqzkfwjlso4xl4dn
-  password: 55sr4jfcmwvaddh4
-  port: 27822
-  server: dl.shayanshopsoftnew.ir
-  skip-cert-verify: false
-  sni: dl.shayanshopsoftnew.ir
+- name: '8|@OutlineReleasedKey #2'
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  port: 37447
+  server: 31.56.184.37
+  sni: sin.wolfrzb.com
   tls: false
   type: hysteria2
 - name: 8|Telegram:@v2rayng3
@@ -128,7 +105,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 8|🇺🇸US-@VPNine1
+- name: '8|@meliproxyy #1'
   obfs: salamander
   obfs-password: 4c4140ccb4e89dafc64f531869838f1c
   password: Vpndanger
@@ -158,7 +135,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #3'
+- name: '8|@OutlineReleasedKey #4'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
