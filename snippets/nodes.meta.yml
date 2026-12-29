@@ -1,9 +1,16 @@
 proxies:
-- name: '8|@OutlineReleasedKey #1'
+- name: '8|@OutlineReleasedKey #2'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
   sni: 91.211.27.231
+  tls: false
+  type: hysteria2
+- name: '8|@OutlineReleasedKey #1'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: 8|@VPsave
@@ -21,7 +28,7 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #2'
+- name: '8|@OutlineReleasedKey #3'
   password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
   port: 37447
   server: 31.56.184.37
@@ -56,6 +63,14 @@ proxies:
   server: 128.140.7.223
   skip-cert-verify: false
   sni: dash.mahdighofran.xyz
+  tls: false
+  type: hysteria2
+- name: 8|🇰KR-@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 3.38.97.5
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: 8|🚹100@v2ray_configs_pools
@@ -106,7 +121,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #3'
+- name: '8|@OutlineReleasedKey #4'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 103.97.91.17
@@ -114,7 +129,7 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #4'
+- name: '8|@OutlineReleasedKey #5'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 23.82.99.162
@@ -122,7 +137,7 @@ proxies:
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #5'
+- name: '8|@OutlineReleasedKey #6'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 51.81.87.73
@@ -136,6 +151,14 @@ proxies:
   port: 443
   server: cn2-1.biuioi.eu.org
   sni: cn2-1.biuioi.eu.org
+  tls: false
+  type: hysteria2
+- name: 8|35@oneclickvpnkeys
+  password: dongtaiwang.com
+  port: 22000
+  server: 62.210.124.146
+  skip-cert-verify: true
+  sni: www.microsoft.com
   tls: false
   type: hysteria2
 - name: '8|@meliproxyy #1'
