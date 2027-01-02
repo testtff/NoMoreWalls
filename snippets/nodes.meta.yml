@@ -6,12 +6,23 @@ proxies:
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: 8|97@v2ray_configs_pools
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  port: 443
-  server: 108.181.9.242
+- name: '8|@OutlineReleasedKey #1'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
   skip-cert-verify: true
-  sni: iosapps.itunes.apple.com
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  fingerprint: chrome
+  name: 8|@meliproxyy
+  obfs: salamander
+  obfs-password: 5wlcn3lho0wm4vvo
+  password: 5msde2j7ysoafgee
+  port: 52029
+  server: matchmaking.metsima.com
+  sni: matchmaking.metsima.com
   tls: false
   type: hysteria2
 - name: 8|vpnbaz
@@ -42,14 +53,6 @@ proxies:
   server: 128.140.7.223
   skip-cert-verify: false
   sni: dash.mahdighofran.xyz
-  tls: false
-  type: hysteria2
-- name: 8|🚹100@v2ray_configs_pools
-  password: AJ02ZEa6nTedX4HpVsdk
-  port: 8444
-  server: 176.122.142.220
-  skip-cert-verify: true
-  sni: www.lovelive-anime.jp
   tls: false
   type: hysteria2
 - name: 8|+@Azarakhsh_Proxy+
@@ -91,27 +94,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 8|@KAFING_2
-  obfs: salamander
-  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-  port: 35000
-  server: 181.214.99.162
-  skip-cert-verify: true
-  sni: api.kermanshahi.org
-  tls: false
-  type: hysteria2
-- name: '8|@KAFING_2 #2'
-  obfs: salamander
-  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-  port: 35000
-  server: 5.175.249.174
-  skip-cert-verify: true
-  sni: api.kermanshahi.org
-  tls: false
-  type: hysteria2
-- name: '8|@OutlineReleasedKey #1'
+- name: '8|@OutlineReleasedKey #2'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 103.97.91.17
@@ -119,7 +102,7 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #2'
+- name: '8|@OutlineReleasedKey #4'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 209.50.228.248
@@ -127,15 +110,17 @@ proxies:
   sni: ma2.freeguard.org
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #3'
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 23.82.99.162
+- name: 8|👽44@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  password: capadm0121188a
+  port: 443
+  server: 66.70.179.198
   skip-cert-verify: true
-  sni: dal3.freeguard.org
+  sni: vpn.local
   tls: false
   type: hysteria2
-- name: '8|@OutlineReleasedKey #4'
+- name: '8|@OutlineReleasedKey #5'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
